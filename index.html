@@ -1,27 +1,66 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مشروعي على GitHub</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة المتدربة</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <header>
-    <h1>مشروعي التدريبي</h1>
-    <p>هذا المشروع للتدريب العملي</p>
+    <h1>مرحبًا بكم في صفحتي الشخصية</h1>
   </header>
 
-  <main>
-    <section>
-      <h2>نبذة</h2>
-      <p>تم إنشاء هذا المشروع كتجربة لرفع الملفات على GitHub.</p>
-      <button id="btn">اضغط هنا</button>
-    </section>
-  </main>
+  <!-- المحتوى الرئيسي مع Grid -->
+  <div class="main-content">
+    <!-- العمود الأيسر: التعريف + قائمة التجهيزات -->
+    <div class="left-column">
+      <div class="intro">
+        <img src="profile.jpg" alt="صورة المتدربة" class="profile-pic">
+        <div>
+          <h2>ريماس الزهراني</h2>
+          <p>طالبة تدريب تعاوني في الكلية التقنية، مهتمة بتطوير الويب باستخدام HTML وCSS وJavaScript.</p>
+        </div>
+      </div>
+
+      <section class="equipment-section">
+        <h3>التجهيزات التدريبية المطلوبة</h3>
+        <ul>
+          <li>أجهزة كمبيوتر</li>
+          <li>إنترنت عالي السرعة</li>
+          <li>كراسي وطاولات</li>
+          <li>سبورة وأقلام</li>
+          <li>أدوات مكتبية متنوعة</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- العمود الأيمن: النموذج -->
+    <div class="right-column">
+      <section class="form-section">
+        <h3>نموذج جمع بيانات احتياجات المدربين</h3>
+        <form>
+          <label for="name">اسم المدرب:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="department">القسم التدريبي:</label>
+          <input type="text" id="department" name="department" required>
+
+          <label for="needs">الاحتياجات التدريبية:</label>
+          <textarea id="needs" name="needs" rows="4" required></textarea>
+
+          <label for="date">التاريخ:</label>
+          <input type="text" id="date" name="date" placeholder="يوم - شهر - سنة">
+
+          <button type="submit">إرسال النموذج</button>
+        </form>
+      </section>
+    </div>
+  </div>
 
   <footer>
-    <p>تم بواسطة: ريمـاس</p>
+    <p>© 2025 الكلية التقنية - تدريب تعاوني</p>
   </footer>
 
   <script src="script.js"></script>
